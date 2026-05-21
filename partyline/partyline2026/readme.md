@@ -1,31 +1,33 @@
 todo
 
+check, find fonts
+
 in layout
 
 new phones
+map
 
 in layout draft
 
 year in review
 operator
+life of the payphone
+druids log
+new phones
+detroit phone stolen
+the old town crier - XXX needs image
+usage
+breedx faq
+damage report
 
 in directory
 
-detroit phone stolen
 hudson hale map
-breedx faq
 mark van rosenstiel
-druids log
-damage report
 other projects
 speak to assert your humanity
 puzzle answers
-usage
 fiona image
-the old town crier
-map
-new phones
-life of the payphone
 old town crier content
 
 in blog not yet in directory
