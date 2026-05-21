@@ -1,10 +1,17 @@
 todo
 
+in layout
+
+new phones
+
+in layout draft
+
+year in review
+operator
+
 in directory
 
 detroit phone stolen
-operator log
-year in review
 hudson hale map
 breedx faq
 mark van rosenstiel
