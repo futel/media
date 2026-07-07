@@ -1,7 +1,3 @@
-todo
-
-check, find fonts
-
 in layout
 
 new phones
@@ -15,28 +11,31 @@ life of the payphone
 druids log
 new phones
 detroit phone stolen
-the old town crier - XXX needs image
+the old town crier
 usage
 breedx faq
 damage report
-
-in directory
-
-hudson hale map
-mark van rosenstiel
+old town crier content
 other projects
 speak to assert your humanity
+hudson hale map
+mark van rosenstiel
 puzzle answers
-fiona image
-old town crier content
+front cover
 
-in blog not yet in directory
+not yet in directory
+
+back cover
+support, ack
+image credits
+
+in blog not yet in directory, add?
 
 blog articles
 - mantaining a futel payphone in ypsi?
 - LFFC article?
 
-not yet in blog
+not yet in blog, add?
 
 photos from 2025
 status report
@@ -46,8 +45,4 @@ articles from admin/articles
 - used to fit in to the env
 - experience of being in the phone, prev uses
 
-not yet in directory
 
-front cover
-back cover
-support, ack
